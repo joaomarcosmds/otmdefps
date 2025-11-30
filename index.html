@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domine Seu PC e Free Fire: Otimização Profissional que Muda Tudo!</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.7; 
+            color: #2c3e50; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            overflow-x: hidden;
+        }
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2MDAiIHZpZXdCb3g9IjAgMCAxMjAwIDYwMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTSAwIDYwMEw2MDAgMEwxMjAwIDYwMFoiIGZpbGw9InJnYmEoMTAsMTA1LDI1NSwwLjIzKSIvPgo8L3N2Zz4K') center/cover; 
+            height: 100vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            color: white; 
+            position: relative; 
+        }
+        .hero-content { position: relative; z-index: 2; max-width: 900px; padding: 0 20px; }
+        h1 { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; margin-bottom: 1.5rem; text-shadow: 0 4px 12px rgba(0,0,0,0.7); letter-spacing: -0.02em; }
+        .subtitle { font-size: 1.4rem; margin-bottom: 2.5rem; opacity: 0.95; max-width: 700px; margin-left: auto; margin-right: auto; }
+        .cta { 
+            background: linear-gradient(45deg, #e74c3c, #c0392b); 
+            color: white; 
+            padding: 1.2rem 3rem; 
+            font-size: 1.2rem; 
+            font-weight: 700; 
+            border: none; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); 
+            text-decoration: none; 
+            display: inline-block; 
+            box-shadow: 0 12px 40px rgba(231,76,60,0.4); 
+            position: relative; 
+            overflow: hidden;
+        }
+        .cta:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(231,76,60,0.6); }
+        .cta:active { transform: translateY(-2px); }
+        section { padding: 100px 20px; max-width: 1200px; margin: 0 auto; }
+        .optimization { background: rgba(255,255,255,0.95); backdrop-filter: blur(20px); border-radius: 24px; margin: 3rem auto; padding: 4rem; box-shadow: 0 25px 80px rgba(0,0,0,0.15); }
+        .optimization h2 { font-size: 2.8rem; text-align: center; margin-bottom: 2.5rem; color: #2c3e50; }
+        .optimization p { font-size: 1.25rem; margin-bottom: 1.5rem; color: #34495e; line-height: 1.8; }
+        .highlight { background: linear-gradient(120deg, #ffd700, #ffed4e); color: #d35400; padding: 0.5rem 1.2rem; border-radius: 12px; font-weight: 700; display: inline-block; margin: 1rem 0; }
+        .benefits { background: linear-gradient(135deg, #f8f9fa, #e9ecef); }
+        .benefits h2 { font-size: 2.8rem; text-align: center; margin-bottom: 4rem; color: #2c3e50; }
+        .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; }
+        .card { background: white; padding: 3rem; border-radius: 24px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,0.1); transition: all 0.4s ease; position: relative; overflow: hidden; }
+        .card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #e74c3c, #f39c12, #27ae60); }
+        .card:hover { transform: translateY(-12px); box-shadow: 0 30px 80px rgba(0,0,0,0.15); }
+        .card h3 { font-size: 1.8rem; margin-bottom: 1.5rem; color: #2c3e50; }
+        .card p { font-size: 1.15rem; color: #5a6c7d; }
+        .whatsapp { 
+            background: linear-gradient(135deg, #25d366, #128c7e); 
+            color: white; 
+            text-align: center; 
+            padding: 80px 20px; 
+            clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 100%);
+        }
+        .whatsapp h2 { font-size: 3rem; margin-bottom: 1.5rem; }
+        .phone { font-size: 2.8rem; font-weight: 800; display: block; margin-bottom: 1.5rem; letter-spacing: 0.05em; }
+        .price-tag { 
+            display: inline-block; 
+            background: rgba(255,255,255,0.2); 
+            padding: 1rem 2rem; 
+            border-radius: 50px; 
+            font-size: 2rem; 
+            font-weight: 800; 
+            backdrop-filter: blur(10px); 
+            margin: 1rem 0 2rem 0;
+        }
+        .footer { background: #1a1a1a; color: #bdc3c7; text-align: center; padding: 3rem; font-size: 0.95rem; }
+        .video-section { max-width: 1000px; margin: 4rem auto; text-align: center; padding: 0 20px; }
+        .video-section h2 { font-size: 2.6rem; margin-bottom: 2rem; color: #2c3e50; }
+        .video-wrapper { 
+            position: relative; 
+            padding-bottom: 56.25%; 
+            height: 0; 
+            overflow: hidden; 
+            border-radius: 20px; 
+            box-shadow: 0 25px 60px rgba(0,0,0,0.3); 
+            margin-bottom: 3rem; 
+        }
+        .video-wrapper video { 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 100%; 
+            border-radius: 20px; 
+            object-fit: cover;
+        }
+        @media (max-width: 768px) { 
+            .optimization { padding: 2.5rem 1.5rem; margin: 2rem 1rem; } 
+            h1 { font-size: 2.8rem; } 
+            .whatsapp h2 { font-size: 2.2rem; }
+            .phone { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>🚀 Seu Pc Não é Ruim Ele Só está configurado errado!</h1>
+            <p class="subtitle">Descubra o método profissional que <span class="highlight">aumenta FPS em até 240</span> SEM comprar hardware novo. Qualquer PC vira monstro gamer com essas configurações secretas que pros usam!</p>
+        </div>
+    </div>
+
+    <section class="video-section">
+        <h2>Veja na PRÁTICA Como Seu PC Vai Voar!</h2>
+        <div class="video-wrapper">
+            <!-- ✅ CORRIGIDO PARA GITHUB PAGES - SEM BARRA NO INÍCIO -->
+            <video controls preload="metadata" playsinline poster="https://via.placeholder.com/1280x720/2c3e50/ffffff?text=Vídeo+Carregando">
+                <source src="otmpc.mp4" type="video/mp4">
+                <source src="otmpc.webm" type="video/webm">
+                <source src="otmpc.ogg" type="video/ogg">
+                Seu navegador não suporta vídeo HTML5. <a href="otmpc.mp4">Baixe o vídeo aqui</a>.
+            </video>
+        </div>
+    </section>
+
+    <a href="https://wa.me/5574991919482?text=🔥%20Oi!%20Quero%20as%20dicas%20de%20otimização%20PC%20Free%20Fire%20por%20R%2419,99%20AGORA!" class="cta">GARANTA por APENAS R$19,99 🔥</a>
+
+    <!-- RESTO DO CÓDIGO MANTIDO IGUAL -->
+    <section class="optimization">
+        <h2>💻 A Verdade Sobre Otimização que Ninguém Conta</h2>
+        <p><strong>Não importa se seu PC é antigo ou "fraco"</strong> – o segredo está nas CONFIGURAÇÕES certas que liberam todo o poder escondido do seu hardware.</p>
+        <p class="highlight">Eu vou te mostrar como eliminar 95% dos travamentos, dobrar o FPS no Free Fire e rodar QUALQUER jogo suave – de Valorant a Fortnite – tudo isso em <span style="color: #e74c3c; font-weight: 900;">5 passos simples</span>.</p>
+        <p>Enquanto outros gastam R$2.000 em upgrade, você vai <strong>dominar o mesmo método dos streamers profissionais</strong> que transformam PCs de escritório em feras gamers. Resultado imediato ou seu dinheiro de volta!</p>
+    </section>
+
+    <section class="benefits">
+        <h2>Resultados que Vão Te Deixar de QUEIXA ABERTA</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>⚡ FPS Explode em 5 Minutos</h3>
+                <p>De 30fps travando para 120fps+ suave. Free Fire vira um sonho – mira precisa, zero input lag, vitória atrás de vitória.</p>
+            </div>
+            <div class="card">
+                <h3>🎮 Qualquer Jogo no Ultra</h3>
+                <p>Valorant, Fortnite, CS2, League... Seu PC roda tudo no máximo sem suar. Configurações universais que funcionam em qualquer máquina.</p>
+            </div>
+            <div class="card">
+                <h3>🏆 Estratégias Free Fire Pro</h3>
+                <p>Sensibilidade perfeita, binds secretas e truques que só top 1% usam. Do Bronze ao Mestre em semanas!</p>
+            </div>
+            <div class="card">
+                <h3>💰 Zero Risco – Garantia Total</h3>
+                <p>Se não triplicar seu FPS em 24h, devolvo cada centavo. Milhares já transformaram seus PCs – você é o próximo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="whatsapp">
+        <h2>Pague R$19,99 e Receba TUDO no Zap Agora!</h2>
+        <span class="price-tag">APENAS R$19,99</span>
+        <a href="https://wa.me/5574991919482?text=🚀%20Oi!%20Quero%20as%20dicas%20PC%20Free%20Fire%20por%20R%2419,99!%20Manda%20o%20Pix!" class="phone">+55 74 99191-9482</a>
+        <p><strong>Pagamento Pix instantâneo</strong> → Dicas completas no WhatsApp em 2 minutos → Seu PC voando em 5 minutos!</p>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Método PC Gamer Pro. Transformando PCs comuns em máquinas de rank 1. Resultados reais, garantia total.</p>
+    </footer>
+</body>
+</html>
